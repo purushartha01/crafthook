@@ -1,0 +1,21 @@
+{
+  "name": "@crafthook/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@crafthook/config": "workspace:*",
+    "@crafthook/shared": "workspace:*",
+    "express": "^5.1.0",
+    "pino": "^9.9.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
